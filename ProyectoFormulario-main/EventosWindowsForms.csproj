@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <SignAssembly>False</SignAssembly>
+    <AssemblyName>ProyectoFormularios</AssemblyName>
+    <AssemblyTitle>ProyectoFormularios</AssemblyTitle>
+    <RootNamespace>ProyectoFormularios</RootNamespace>
+  </PropertyGroup>
+
+</Project>
